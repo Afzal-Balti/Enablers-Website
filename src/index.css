@@ -7,8 +7,6 @@ body {
   @apply font-poppins;
 }
 
-
-
 ul.custom-dots {
   position: absolute !important;
   bottom: 20px !important;
@@ -31,7 +29,7 @@ ul.custom-dots {
 }
 
 .slick-dots  {
-  display: none !important; 
+  /* display: none !important;  */
 }
 
 
@@ -46,11 +44,11 @@ ul.custom-dots {
 }
 
 .slick-dots .slick-dots-bottom .custom-dots {
-     display: block !important;
+     /* display: block !important; */
 }
 
 .ul .custom-dots{
-  display: block ;
+  /* display: block ; */
 }
 
 ol, ul, menu {
