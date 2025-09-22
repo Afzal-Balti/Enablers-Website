@@ -45,6 +45,13 @@ ul.custom-dots {
   position: relative;
 }
 
+.slick-dots .slick-dots-bottom .custom-dots {
+     display: block !important;
+}
+
+.ul .custom-dots{
+  display: block ;
+}
 
 ol, ul, menu {
   list-style: none;

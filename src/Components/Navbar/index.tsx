@@ -72,7 +72,7 @@ const Navbar: React.FC = () => {
           </div>
 
           <div className="lg:w-80 sm:p-4  lg:py-3 md:py-3  ">
-            <div className="lg:w-32 md:w-16 w-16 lg:h-full md:h-20 h-20 bg-[#067ef5] lg:mx-8 md:mx-0 mx-0 justify-items-center lg:py-4 md:py-2 py-2">
+            <div className="lg:w-32 md:w-16 w-16 lg:h-full md:h-20 h-20 bg-[#9cee69] lg:mx-8 md:mx-0 mx-0 justify-items-center lg:py-4 md:py-2 py-2">
               <img
                 src={ContactLogo}
                 className=" lg:w-10 md:w-9 w-9 lg:h-10 md:h-9 h-9 p-1 "

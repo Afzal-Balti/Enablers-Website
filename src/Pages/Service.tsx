@@ -21,7 +21,7 @@ const Service: React.FC = () => {
         </p>
         <div className="w-full bg-[#f2f2f2] text-center py-8 sm:py-12 md:py-14">
           <input
-            className="w-11/12 sm:w-3/4 md:w-1/2 h-12 sm:h-16 md:h-20 font-poppins text-base sm:text-lg md:text-xl bg-[#f0f8ff] px-4 sm:px-6 rounded-full outline-none border-black border-2"
+            className="w-11/12 sm:w-3/4 md:w-1/2 h-12 sm:h-16 md:h-20 font-poppins text-base sm:text-lg md:text-xl bg-[#f0f8ff] px-4 sm:px-6 rounded-full outline-none border-[#9cee69] border-2"
             type="text"
             placeholder="Search Service"
           />
@@ -32,7 +32,7 @@ const Service: React.FC = () => {
             {serviceInfo.map((item) => (
               <div
                 key={item.id}
-                className="w-full flex flex-col items-center text-center p-6 sm:p-8 md:p-12 rounded-xl bg-white border-orange-500 border-4 transition-shadow duration-300 hover:shadow-xl cursor-pointer"
+                className="w-full flex flex-col items-center text-center p-6 sm:p-8 md:p-12 rounded-xl bg-white border-[#9cee69] border-4 transition-shadow duration-300 hover:shadow-xl cursor-pointer"
               >
                 <img
                   src={item.iconuser}
@@ -49,7 +49,7 @@ const Service: React.FC = () => {
                       className="w-16 sm:w-24 md:w-32 h-auto"
                       alt="Corporate Icon"
                     />
-                    <button className="w-24 sm:w-28 md:w-32 h-8 sm:h-9 md:h-10 bg-blue-500 mt-4 sm:mt-5 rounded-md text-white font-poppins text-sm sm:text-base">
+                    <button className="w-24 sm:w-28 md:w-32 h-8 sm:h-9 md:h-10 bg-[#9cee69] hover:bg-black  mt-4 sm:mt-5 rounded-md text-white font-poppins text-sm sm:text-base">
                       {item.text}
                     </button>
                   </div>
@@ -59,7 +59,7 @@ const Service: React.FC = () => {
                       className="w-16 sm:w-24 md:w-32 h-auto"
                       alt="Corporate Icon"
                     />
-                    <button className="w-24 sm:w-28 md:w-32 h-8 sm:h-9 md:h-10 bg-blue-500 mt-4 sm:mt-5 rounded-md text-white font-poppins text-sm sm:text-base">
+                    <button className="w-24 sm:w-28 md:w-32 h-8 sm:h-9 md:h-10 bg-[#9cee69] hover:bg-black mt-4 sm:mt-5 rounded-md text-white font-poppins text-sm sm:text-base">
                       {item.text}
                     </button>
                   </div>
@@ -132,7 +132,7 @@ const Service: React.FC = () => {
         </div>
 
         <div className="w-full flex justify-center mt-8 sm:mt-10 md:mt-12 lg:py-6">
-          <div className="w-80 sm:w-96 h-12 sm:h-14 md:h-16 bg-blue-500 hover:bg-black cursor-pointer text-white flex items-center justify-center shadow-lg transition-colors duration-300">
+          <div className="w-80 sm:w-96 h-12 sm:h-14 md:h-16 bg-[#9cee69] hover:bg-black cursor-pointer text-white flex items-center justify-center shadow-lg transition-colors duration-300">
             <div className="flex items-center space-x-4">
               <hr className="w-12 sm:w-16 border-t-4 border-white" />
               <p className="font-poppins font-bold tracking-widest">

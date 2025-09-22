@@ -69,7 +69,7 @@ function EnablerNetwrok() {
                     className="lg:w-full w-full h-auto"
                     alt="Image 1"
                   />
-                  <div className="w-[63%] h-72 bg-[#f05c2f8c] absolute z-20 top-80">
+                  <div className="w-[63%] h-72 bg-[#9cee69] absolute z-20 top-80">
                     <div className="w-full p-12 ">
                       <h2 className=" font-poppins text-4xl text-white font-bold">
                         SAQIB AZHAR
@@ -98,7 +98,7 @@ function EnablerNetwrok() {
                     className="lg:w-full w-full h-auto"
                     alt="Image 2"
                   />
-                  <div className="w-[63%] h-72 bg-[#f05c2f8c] absolute z-20 top-80">
+                  <div className="w-[63%] h-72 bg-[#9cee69] absolute z-20 top-80">
                     <div className="w-full p-12 ">
                       <h2 className=" font-poppins text-4xl font-bold text-white">
                         FAISAL AZHAR
@@ -145,7 +145,7 @@ function EnablerNetwrok() {
                 ))}
               </div>
               <div className="w-full flex justify-center p-4 sm:p-5">
-                <div className="w-full sm:w-80 lg:w-96 justify-center  flex flex-row h-14 sm:h-16 bg-[#067ef5] cursor-pointer hover:bg-black px-8 sm:px-12 py-3 sm:py-5 gap-4 sm:gap-6">
+                <div className="w-full sm:w-80 lg:w-96 justify-center  flex flex-row h-14 sm:h-16 bg-[#9cee69] cursor-pointer hover:bg-black px-8 sm:px-12 py-3 sm:py-5 gap-4 sm:gap-6">
                   <hr className="w-10 sm:w-12 border-t-4 text-white my-2 sm:my-3" />
                   <p className="text-white text-base sm:text-lg lg:text-xl font-poppins font-bold ">
                     FIND OUT MORE
@@ -168,46 +168,53 @@ function EnablerNetwrok() {
             >
               <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 bg-black bg-opacity-60">
                 {Infromation.map((item) => (
-                  <div
-                    key={item.id}
-                    className="w-full cursor-pointer hover:bg-[#cc5438] border-2 p-4 sm:p-6 md:p-8 lg:p-12 transition-all duration-300 relative"
-                    onMouseEnter={() => setHover(item.id)}
-                    onMouseLeave={() => setHover(null)}
-                  >
-                    <div className="relative z-10">
-                      <h2 className="font-poppins font-bold text-xl sm:text-2xl md:text-3xl lg:text-5xl text-white">
-                        {item.heading}
-                      </h2>
-                      {hover === item.id && (
+                  <>
+                    {item.id === 1 ? (
+                      <div className="w-full mt-3 sm:mt-4 hover:bg-blue p-6 ">
+                        <h1 className="font-poppins font-bold text-xl sm:text-2xl md:text-3xl lg:text-5xl text-white">
+                          OUR PROJECT
+                        </h1>
                         <p className="font-poppins text-sm sm:text-base md:text-lg lg:text-2xl tracking-wide py-2 sm:py-3 md:py-4 lg:py-5 text-white">
-                          {item.description}
+                          Established in 2018, Enablers has continuously been
+                          working to make Pakistan a growing eCommerce hub,
+                          enabling the youth to build an entrepreneurial mindset
                         </p>
-                      )}
-                      <div className="mt-2 sm:mt-3 lg:mt-4">
-                        <img
-                          src={item.icon}
-                          alt={item.heading}
-                          className="max-w-[60px] sm:max-w-[80px] md:max-w-[100px] lg:max-w-[120px] h-auto"
-                        />
-                      </div>
-                      {item.id === 1 && (
-                        <div className="w-full mt-3 sm:mt-4">
-                          <p className="font-poppins text-sm sm:text-base md:text-lg lg:text-2xl tracking-wide py-2 sm:py-3 md:py-4 lg:py-5 text-white">
-                            {item.description}
+                        <div className="w-72 max-w-[280px]  sm:max-w-sm flex flex-row h-12 sm:h-14 lg:h-16 px-4 sm:px-8 lg:px-10 bg-transparent border-2 cursor-pointer group-hover: hover:bg-[#067ef5] hover:border-0 py-2 sm:py-3 lg:py-5 gap-4 sm:gap-6 lg:gap-10">
+                          <hr className="w-8 sm:w-10 lg:w-12 border-t-4 text-white my-1 sm:my-2 lg:my-3" />
+                          <p className="text-white text-sm sm:text-base lg:text-xl font-poppins font-bold">
+                            VIEW ALL
                           </p>
-                          <div className="w-full max-w-[280px]  sm:max-w-sm flex flex-row h-12 sm:h-14 lg:h-16 px-4 sm:px-8 lg:px-10 bg-transparent border-2 cursor-pointer hover:bg-black py-2 sm:py-3 lg:py-5 gap-4 sm:gap-6 lg:gap-10">
-                            <hr className="w-8 sm:w-10 lg:w-12 border-t-4 text-white my-1 sm:my-2 lg:my-3" />
-                            <p className="text-white text-sm sm:text-base lg:text-xl font-poppins font-bold hover:text-orange-500">
-                              VIEW ALL
+                        </div>
+                      </div>
+                    ) : (
+                      <div
+                        key={item.id}
+                        className="w-full cursor-pointer hover:bg-[#9cee69] border-2 p-4 sm:p-6 md:p-8 lg:p-12 transition-all duration-300 relative"
+                        onMouseEnter={() => setHover(item.id)}
+                        onMouseLeave={() => setHover(null)}
+                      >
+                        <div className="relative z-10">
+                          <h2 className="font-poppins font-bold text-xl sm:text-2xl md:text-3xl lg:text-5xl text-white">
+                            {item.heading}
+                          </h2>
+                          {hover === item.id && (
+                            <p className="font-poppins text-sm sm:text-base md:text-lg lg:text-2xl tracking-wide py-2 sm:py-3 md:py-4 lg:py-5 text-white">
+                              {item.description}
                             </p>
+                          )}
+                          <div className="mt-2 sm:mt-3 lg:mt-4">
+                            <img
+                              src={item.icon}
+                              alt={item.heading}
+                              className="max-w-[60px] sm:max-w-[80px] md:max-w-[100px] lg:max-w-[120px] h-auto"
+                            />
                           </div>
                         </div>
-                      )}
-                    </div>
-                  </div>
+                      </div>
+                    )}
+                  </>
                 ))}
               </div>
-              
             </div>
           </div>
         </div>

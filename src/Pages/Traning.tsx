@@ -54,14 +54,14 @@ const Traning: React.FC = () => {
                   <div className="p-4 sm:p-6 md:p-8">
                     <p className="text-gray-700 font-poppins text-sm sm:text-base md:text-lg h-24 sm:h-28 md:h-32 overflow-hidden">
                       {item.description}
-                      <hr className="w-full border-t border-orange-500 my-3 " />
+                      <hr className="w-full border-t border-[#9cee69] my-3 " />
                     </p>
 
                     <p className="text-black text-base sm:text-lg md:text-xl lg:text-2xl font-bold">
                       {item.startNow.toUpperCase()} <br />
                       {item.timming.toUpperCase()}
                     </p>
-                    <button className="w-full h-12 sm:h-14 md:h-16 bg-blue-600 text-white font-poppins font-semibold text-sm sm:text-base md:text-lg mt-4 sm:mt-6  hover:bg-black transition-colors duration-300">
+                    <button className="w-full h-12 sm:h-14 md:h-16 bg-[#9cee69] text-white font-poppins font-semibold text-sm sm:text-base md:text-lg mt-4 sm:mt-6  hover:bg-black transition-colors duration-300">
                       {item.apply}
                     </button>
                   </div>

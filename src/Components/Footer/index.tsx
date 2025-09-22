@@ -16,8 +16,9 @@ const Footer: React.FC = () => {
               alt="Logo"
             />
 
-            <div className="w-64 sm:w-72 lg:w-80 h-10 lg:p-1 sm:h-12 bg-[#067EF5] mt-6 sm:mt-12 lg:mt-40">
-              <button className=" font-poppins text-white font-bold text-sm sm:text-base">
+            <div className="w-full sm:w-72 lg:w-96 h-10 lg:p-1 lg:py-3 sm:h-12 bg-[#9cee69] mt-6 sm:mt-12 lg:mt-40 flex flex-row hover:bg-black cursor-pointer ">
+             
+              <button className=" font-poppins text-white font-bold text-sm sm:text-base lg:p-0 lg:px-8 ">
                 Become a seller on wish marketplace
               </button>
             </div>
@@ -57,11 +58,11 @@ const Footer: React.FC = () => {
             +92 345 48439302
           </p>
           <hr className="lg:w-full md:w-full w-full border-t-4 text-gray-600 my-3  " />
-          <div className="w-full flex justify-center p-4 sm:p-5 mt-4 sm:mt-6">
-            <div className=" lg:w-72 md:w-full w-full flex flex-row h-14 sm:h-16 bg-[#067ef5] justify-center cursor-pointer hover:bg-black px-8 sm:px-12 py-3 sm:py-5 gap-4 sm:gap-6">
+          <div className="w-full flex justify-center  ">
+            <div className=" lg:w-full md:w-full w-full flex flex-row h-14 sm:h-16 bg-[#9cee69] justify-center cursor-pointer hover:bg-black px-8 sm:px-12 py-3 sm:py-5 gap-4 sm:gap-6">
               <hr className="w-10 sm:w-12 border-t-4 text-white my-2 sm:my-3" />
-              <p className="text-white text-base sm:text-lg lg:text-xl  font-poppins font-bold hover:text-orange-500">
-                VIEW ALL
+              <p className="text-white text-base sm:text-lg lg:text-xl  font-poppins font-bold">
+                CONTACT SUPPORT
               </p>
             </div>
           </div>
