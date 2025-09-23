@@ -1,6 +1,7 @@
 import React from "react";
 import CarouselComp from "../../Components/Carousel/index";
 import award from "../../assets/Images/awards.webp";
+import { HeaderParagh, HeaderText, TextComponent } from "../../CommonText";
 
 function HeaderComp() {
   return (
@@ -8,12 +9,10 @@ function HeaderComp() {
       <div className="lg:w-[40%] lg:block justify-center py-6 lg:py-10 px-4">
         <div className="w-full  max-w-[80%] mx-auto">
           <p className="text-3xl sm:text-4xl lg:text-5xl font-poppins font-bold tracking-wide">
-            PAKISTAN LARGEST ECOMMERCE NETWORK
+            <TextComponent text={HeaderText} />
           </p>
           <p className="text-xl sm:text-2xl lg:text-3xl tracking-wide py-6 lg:py-10">
-            Enablers is directing the people of Pakistan towards business
-            growth, working on the biggest markets of the world, and becoming
-            successful entrepreneurs.
+            <TextComponent text={HeaderParagh} />
           </p>
           <div className="w-full">
             <img src={award} className="w-full h-auto" alt="Award" />

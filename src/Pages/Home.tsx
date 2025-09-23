@@ -4,7 +4,7 @@ import Footer from "../Components/Footer/index";
 import EnablerNetwrok from "../Components/NetworkInfo";
 import ColaboratTeam from "../Components/Colaborate";
 import HeaderComp from "../Components/Header";
-
+import { AsSeenOn, EnablerHelp, TextComponent } from "../CommonText";
 
 const Home: React.FC = () => {
   return (
@@ -17,10 +17,10 @@ const Home: React.FC = () => {
 
       <div className="w-full p-4 sm:p-8 lg:p-16 bg-[#F2F2F2]">
         <h2 className="font-poppins font-bold text-2xl sm:text-3xl lg:text-4xl">
-          AS SEEN ON
+          <TextComponent text={AsSeenOn} />
         </h2>
         <p className="font-poppins text-base sm:text-lg lg:text-xl tracking-wide py-2">
-          to help brands grow in the hyperconnected age
+          <TextComponent text={EnablerHelp} />
         </p>
         <ColaboratTeam />
         <Footer />

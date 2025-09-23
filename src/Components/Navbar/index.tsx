@@ -17,19 +17,19 @@ const Navbar: React.FC = () => {
           </div>
 
           <div className="md:w-full  w-full max-lg:hidden flex md:flex-row justify-around md:mt-12  font-poppins font-bold ">
-            <p className="py-4  hover:text-orange-500 hover:underline underline-offset-[22px] cursor-pointer ">
+            <p className="py-4  hover:text-[#9cee69] hover:underline underline-offset-[22px] cursor-pointer ">
               CETOGOREIS
             </p>
-            <p className="py-4 hover:text-orange-500 hover:underline underline-offset-[22px] cursor-pointer ">
+            <p className="py-4 hover:text-[#9cee69] hover:underline underline-offset-[22px] cursor-pointer ">
               ABOUT
             </p>
             <p
-              className="py-4 hover:text-orange-500 hover:underline underline-offset-[22px] cursor-pointer "
+              className="py-4 hover:text-[#9cee69] hover:underline underline-offset-[22px] cursor-pointer "
               onClick={() => navigate("/service")}
             >
               SERVICE
             </p>
-            <div className="w-28 h-14 py-4 bg-[#f05c2f] group-hover: hover:bg-blue-500  hover:underline underline-offset-[22px] ">
+            <div className="w-28 h-14 py-4 bg-[#9cee69] group-hover: hover:bg-green-500  hover:underline underline-offset-[22px]  cursor-pointer">
               <p
                 className="w-full text-center text-white   hover:underline underline-offset-[22px] cursor-pointer "
                 onClick={() => navigate("/traning")}
@@ -37,27 +37,27 @@ const Navbar: React.FC = () => {
                 TRANINGS
               </p>
             </div>
-            <p className="py-4 hover:text-orange-500 hover:underline underline-offset-[22px] cursor-pointer ">
+            <p className="py-4 hover:text-[#9cee69] hover:underline underline-offset-[22px] cursor-pointer ">
               KIDS CLUB
             </p>
-            <div className="w-32 h-14 py-4  bg-green-600 group-hover: hover:underline underline-offset-[23px] hover:bg-blue-500">
+            <div className="w-32 h-14 py-4  bg-[#9cee69] group-hover: hover:underline underline-offset-[23px] hover:bg-green-500 cursor-pointer">
               <p className="text-center  cursor-pointer  text-white">
                 YOUNG FEST
               </p>
             </div>
-            <p className="py-4 hover:text-orange-500 hover:underline underline-offset-[22px] cursor-pointer ">
+            <p className="py-4 hover:text-[#9cee69] hover:underline underline-offset-[22px] cursor-pointer ">
               CERTIFICATIONS
             </p>
-            <p className="py-4 hover:text-orange-500 hover:underline underline-offset-[22px] cursor-pointer ">
+            <p className="py-4 hover:text-[#9cee69] hover:underline underline-offset-[22px] cursor-pointer ">
               WORC
             </p>
-            <p className="py-4 hover:text-orange-500 hover:underline underline-offset-[22px]  cursor-pointer ">
+            <p className="py-4 hover:text-[#9cee69] hover:underline underline-offset-[22px]  cursor-pointer ">
               SCHOOL
             </p>
-            <p className="py-4 hover:text-orange-500 hover:underline  underline-offset-[22px] cursor-pointer ">
+            <p className="py-4 hover:text-[#9cee69] hover:underline  underline-offset-[22px] cursor-pointer ">
               COLLEGE
             </p>
-            <p className="py-4 hover:text-orange-500 hover:underline underline-offset-[22px] cursor-pointer ">
+            <p className="py-4 hover:text-[#9cee69] hover:underline underline-offset-[22px] cursor-pointer ">
               LOCATIONS
             </p>
           </div>
@@ -72,7 +72,7 @@ const Navbar: React.FC = () => {
           </div>
 
           <div className="lg:w-80 sm:p-4  lg:py-3 md:py-3  ">
-            <div className="lg:w-32 md:w-16 w-16 lg:h-full md:h-20 h-20 bg-[#9cee69] lg:mx-8 md:mx-0 mx-0 justify-items-center lg:py-4 md:py-2 py-2">
+            <div className="lg:w-32 md:w-16 w-16 lg:h-full md:h-20 h-20 bg-[#9cee69] hover:bg-green-500 cursor-pointer lg:mx-8 md:mx-0 mx-0 justify-items-center lg:py-4 md:py-2 py-2">
               <img
                 src={ContactLogo}
                 className=" lg:w-10 md:w-9 w-9 lg:h-10 md:h-9 h-9 p-1 "

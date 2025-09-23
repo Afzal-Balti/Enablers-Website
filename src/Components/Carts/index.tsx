@@ -1,9 +1,13 @@
 import React from "react";
-
 import AwardImage from "../../assets/Images/Enablers12.webp";
-
 import "../../DecelerationImage";
 import { MissionTask } from "../../Data/MockData";
+import {
+  EnablerMissionText,
+  EnablersCartText,
+  FindOutText,
+  TextComponent,
+} from "../../CommonText";
 
 const Carts: React.FC = () => {
   return (
@@ -15,14 +19,10 @@ const Carts: React.FC = () => {
         <div className="lg:w-1/2 w-full bg-[#3a3a3a] p-6 sm:p-10 lg:p-28">
           <div className="w-full">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl text-white font-poppins font-bold py-6 tracking-wide">
-              OUR MISSION
+              <TextComponent text={EnablerMissionText} />
             </h2>
             <p className="font-poppins text-lg sm:text-xl lg:text-3xl tracking-wide text-white">
-              Enablers is dedicated to enabling Pakistan as one of the largest
-              eCommerce hubs in the world. Our team has exclusively devoted to
-              helping the people of this country become entrepreneurs and work
-              on international platforms. We aim to create 2 million employment
-              opportunitie
+              <TextComponent text={EnablersCartText} />
             </p>
           </div>
           <div className="w-full sm:w-80 lg:w-96 h-14 sm:h-16 mt-6 lg:mt-10 bg-[#9cee69] hover:bg-black text-center">
@@ -30,7 +30,7 @@ const Carts: React.FC = () => {
               <div className="w-full flex gap-4 justify-center">
                 <hr className="w-10 sm:w-12 border-t-4 font-bold text-white my-2" />
                 <p className="text-white text-base sm:text-lg lg:text-xl">
-                  FIND OUT MORE
+                  <TextComponent text={FindOutText} />
                 </p>
               </div>
             </button>

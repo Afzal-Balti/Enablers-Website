@@ -5,6 +5,7 @@ import userIcon from "../assets/Images/userIcon.png";
 import Footer from "../Components/Footer/index";
 import { serviceInfo } from "../Data/MockData";
 import "../DecelerationImage";
+import { Disclaimer, EnablersBussiness, EnablerSercveli, EnablerService, EnablersServiceText, EnablersWork, GetMember, HowDoesWork, Instruction, TextComponent, WorkParagh } from "../CommonText";
 
 const Service: React.FC = () => {
   return (
@@ -17,7 +18,7 @@ const Service: React.FC = () => {
           alt="Service Banner"
         />
         <p className=" font-poppins font-bold text-3xl sm:text-4xl md:text-5xl p-4 sm:p-6 md:p-8 absolute top-10 sm:top-20 md:top-24 left-4 sm:left-10 md:left-16 z-50 text-white">
-          ENABLERS SERVICES DIRECTORY
+            <TextComponent text ={EnablerService}/>
         </p>
         <div className="w-full bg-[#f2f2f2] text-center py-8 sm:py-12 md:py-14">
           <input
@@ -70,31 +71,23 @@ const Service: React.FC = () => {
           <div className="w-full bg-white p-6 sm:p-8 md:p-12 mt-14 ">
             <div className="w-full py-5">
               <h2 className="font-poppins font-bold text-2xl sm:text-3xl md:text-4xl py-2 text-red-500">
-                Disclaimer
+                <TextComponent text = {Disclaimer}/>
               </h2>
               <p className="font-poppins text-lg sm:text-xl md:text-2xl py-2">
-                Please read the following clauses before proceeding with
-                businesses listed here:
+                <TextComponent text= {Instruction}/>
               </p>
               <ul className="list-disc pl-5">
                 <li className="font-poppins text-base sm:text-lg md:text-2xl py-2">
-                  Enablers Services Directory is listing services providers
-                  only. Once in agreement with the company, clients are solely
-                  responsible for their proceedings.
+                  <TextComponent text=  {EnablersServiceText}/>
                 </li>
                 <li className="font-poppins text-base sm:text-lg md:text-2xl py-2">
-                  Enablers Services Directory will feature reviews posted by
-                  users on each brand. Please refer to our guidelines for
-                  posting reviews.
+                   <TextComponent text= {EnablerSercveli}/>
                 </li>
                 <li className="font-poppins text-base sm:text-lg md:text-2xl py-2">
-                  Enablers Services Directory is working for marketing purposes
-                  only, promoting the businesses listed on our platform.
+                 <TextComponent text ={EnablersWork}/>
                 </li>
                 <li className="font-poppins text-base sm:text-lg md:text-2xl py-2">
-                  All businesses listed here are registered users. Enablers
-                  Services Directory is only responsible for listing and
-                  promoting such brands.
+                <TextComponent text =  {EnablersBussiness}/>
                 </li>
               </ul>
             </div>
@@ -103,14 +96,10 @@ const Service: React.FC = () => {
       </div>
       <div className="w-full bg-white py-8 sm:py-10 md:py-12">
         <h2 className="font-poppins text-3xl sm:text-4xl md:text-5xl font-bold px-4 sm:px-8 md:px-16 lg:px-32">
-          How Does It Work?
+          <TextComponent text= {HowDoesWork}/>
         </h2>
         <p className="font-poppins text-lg sm:text-xl md:text-2xl tracking-normal px-4 sm:px-8 md:px-16 lg:px-32 py-3">
-          Joining Enablers Services Directory Is Simple. All You Need To Do Is
-          To Register Your Brand With Enablers Services Directory, Provide Us
-          With Relevant Details Regarding Your Service Domain And Our Team Will
-          Review your business. (If approved then it will be visible on this
-          page)
+          <TextComponent text =  {WorkParagh}/>
         </p>
 
         <div className="w-full flex flex-col sm:flex-row justify-between items-center mt-6 sm:mt-8 md:mt-10 px-4 sm:px-8 md:px-16">
@@ -136,7 +125,7 @@ const Service: React.FC = () => {
             <div className="flex items-center space-x-4">
               <hr className="w-12 sm:w-16 border-t-4 border-white" />
               <p className="font-poppins font-bold tracking-widest">
-                GET MEMBERSHIP
+                 <TextComponent text= {GetMember}/>
               </p>
             </div>
           </div>
